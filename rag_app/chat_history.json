@@ -1,0 +1,53 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "Period for Postponing First Semester ?"
+    },
+    {
+      "role": "assistant",
+      "content": "The period for postponing the first semester is:\n\n- **Gregorian dates:** Sunday – Saturday, 23 Aug – 29 Aug 2026  \n- **Hijri dates:** 10 Mar – 16 Mar 1448  \n\n(Source: *academic_calendar.pdf*, page 1)"
+    },
+    {
+      "role": "user",
+      "content": "Level 1?"
+    },
+    {
+      "role": "assistant",
+      "content": "**Level 1 (First Year, Level 1)** – 18 Credit Hours  \n\n| Course Code | Course Title                     | Credits |\n|-------------|----------------------------------|---------|\n| ENGL 100    | English Language                 | 2 |\n| MATH 101    | Calculus I                       | 4 |\n| PHYS 101    | General Physics                  | 4 |\n| ENGL 1004   | Pre‑intermediate English         | 4 |\n| ENG 0013    | Engineering Principles           | 2 |\n| CSCE 0323   | Interactive and Communication Skills | 2 |\n\nTotal credits for Level 1: **18**.  \n\n(Source: *Study_Plan.pdf*, page 1)"
+    },
+    {
+      "role": "user",
+      "content": "Level 1?"
+    },
+    {
+      "role": "assistant",
+      "content": "**Level 1 (First Year)** – 18 Credit Hours  \n\n| Course Code | Course Title                     | Credits |\n|-------------|----------------------------------|---------|\n| ENGL 100    | English Language                 | 2 |\n| MATH 101    | Calculus I                       | 4 |\n| PHYS 101    | General Physics                  | 4 |\n| ENGL 1004   | Pre‑intermediate English         | 4 |\n| ENG 0013    | Engineering Principles           | 2 |\n| CSCE 0323   | Interactive and Communication Skills | 2 |\n\n**Total credits for Level 1:** 18  \n\n(Source: *Study_Plan.pdf*, page 1)"
+    },
+    {
+      "role": "user",
+      "content": "Period for Postponing First Semester ?"
+    },
+    {
+      "role": "assistant",
+      "content": "The period for postponing the first semester is:\n\n- **Gregorian dates:** Sunday – Saturday, 23 Aug – 29 Aug 2026  \n- **Hijri dates:** 10 Mar – 16 Mar 1448  \n\n(Source: *academic_calendar.pdf*, page 1)"
+    },
+    {
+      "role": "user",
+      "content": "many credit hours are required to complete the Software Engineering degree at the University of Hail?"
+    },
+    {
+      "role": "assistant",
+      "content": "The Software Engineering bachelor’s degree at the University of Hail requires **155 credit hours** to complete.  \n\n(Source: *Study_Plan.pdf*, page 6)"
+    },
+    {
+      "role": "user",
+      "content": "when does the final examination period for the first semester?"
+    },
+    {
+      "role": "assistant",
+      "content": "The first‑semester final examination period begins on **Sunday, 20 December 2026** (Gregorian) which corresponds to **11 July 1448** (Hijri).\n\n(Source: *academic_calendar.pdf*, page 1)"
+    }
+  ],
+  "summary": ""
+}
